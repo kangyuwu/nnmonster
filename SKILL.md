@@ -198,6 +198,16 @@ description: 怪物與寵物圖鑑：十四大類 Boss（人形、世界級巨�
 | 2 | 巨型角龍神獸 | 恩恩極光長髮巨獸 |
 | 3 | 巨型發光水母 | 恩恩十環水母 |
 
+## 同材質珍獸（來自 nnidea 001）
+
+原始構想是探險途中「偶爾出現一些奇幻的珍獸」。珍獸可以用和恩恩戰鬥服同一種材質設計，讓整個畫面成一套（材質清單見 `nnelement`）。
+
+| 寫法 | 英文提示詞 |
+|---|---|
+| 同材質珍獸 | `a rare mythical [珍獸] made of [材質], appearing in the distance` |
+| 範例 | `a rare mythical nine-tailed fox made of translucent green jade, appearing in the distance` |
+| 範例 | `a rare mythical phoenix made of molten gold, appearing in the distance` |
+
 ## 搭配建議
 
 - 巨大 Boss 配小寵物，反差最可愛也最好笑（例如小企鵝擋在世界級巨獸面前）。
