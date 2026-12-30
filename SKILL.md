@@ -213,3 +213,32 @@ description: 怪物與寵物圖鑑：十四大類 Boss（人形、世界級巨�
 - 巨大 Boss 配小寵物，反差最可愛也最好笑（例如小企鵝擋在世界級巨獸面前）。
 - 想做反轉：搭配 `nnreels` 池子 P，例如巨型橡皮鴨咆哮到一半打噴嚏。
 - 同一支影片只放一隻主 Boss，畫面才乾淨、補幀才穩。
+
+# 怪獸被擊倒方式／畫面
+
+恩恩的必殺一擊之後，Boss 被打倒的畫面（2026-12-30 新增）。搭配 `nnultimate` 的必殺技使用。
+
+**規則**：Boss 被打倒後仍然留在畫面裡，不能消失、不能整個化掉不見（nnreels 硬規則第 11 條）；會碎裂、化光、化灰的，最後都要留下看得見的殘骸或輪廓。Boss 的體型、顏色和長相不變。畫面裡只有恩恩和 Boss（硬規則第 9 條）。Boss 倒下時可以發出最後一聲咆哮，吼聲要有震懾力。
+
+| 編號 | 名稱 | 說明 | 英文提示詞 |
+|---|---|---|---|
+| K1 | 跪倒在地 | Boss 雙腿一軟，先跪下一膝，再撐不住跪倒，頭垂下 | `the boss's legs buckle, it drops to one knee, then sinks down onto both knees, its head hanging low, still fully visible` |
+| K2 | 向後仰倒・塵雲 | Boss 身體往後倒，重重摔在地上，揚起一大片塵雲 | `the boss topples backward and crashes onto its back, throwing up a huge rolling cloud of dust around its body` |
+| K3 | 向前撲倒 | Boss 往前撲倒，臉朝下砸在地上，地面震一下 | `the boss pitches forward and falls face down onto the ground with a heavy thud, the ground shaking on impact` |
+| K4 | 撞穿地形 | Boss 被打飛，撞穿身後的岩壁、建築或冰壁，卡在碎裂的洞裡 | `the boss is knocked backward and crashes through the rock wall behind it, left slumped in the shattered hole amid falling rubble, still visible` |
+| K5 | 撞倒巨柱或山壁 | Boss 倒下去時撞斷旁邊的巨柱或山壁，碎石一起落下 | `the boss falls sideways and snaps a giant pillar beside it, broken stone crashing down around its body` |
+| K6 | 碎成水晶 | Boss 身體從命中處開始裂成水晶碎片，碎片散落後留下一堆發光的水晶殘骸 | `cracks spread from the point of impact and the boss breaks apart into glittering crystal shards, leaving a heap of glowing crystal remains on the ground` |
+| K7 | 化成光點 | Boss 身體從邊緣開始化成光點飄散，最後留下一個發光的輪廓和一地光屑 | `the boss's body dissolves from its edges into drifting motes of light, leaving a faint glowing outline and scattered light dust where it fell` |
+| K8 | 化成灰燼 | Boss 身體慢慢化成灰燼，被風吹散，地上留下灰燼堆成的輪廓 | `the boss slowly crumbles into ash that drifts away on the wind, leaving an ash outline of its body on the ground` |
+| K9 | 慢動作倒下・恩恩在前景 | 前景是恩恩的背影或側影，背景的 Boss 在慢動作中緩緩倒下 | `over-the-shoulder shot from behind the heroine in the foreground, the boss in the background slowly falling in slow motion, dust hanging in the air` |
+| K10 | 石化 | Boss 從腳開始變成石頭，一路往上蔓延，最後整隻變成石像，裂開幾道縫 | `stone creeps up from the boss's feet and spreads over its whole body until it becomes a cracked stone statue, frozen in place` |
+| K11 | 被轟上天空 | Boss 被打得往上飛起，在空中翻轉，再重重摔回地面 | `the boss is blasted upward into the sky, tumbling through the air, then crashes back down to the ground with a heavy impact` |
+| K12 | 最後咆哮後倒下 | Boss 撐起身體發出最後一聲震懾的咆哮，吼完力氣用盡，倒了下去 | `the boss rears up and lets out one final, fearsome roar, then its strength gives out and it collapses` |
+| K13 | 踉蹌後退再倒 | Boss 被打得踉蹌後退好幾步，腳步不穩，最後失去平衡倒下 | `the boss staggers backward several steps, unsteady on its feet, then loses its balance and falls` |
+| K14 | 側身倒下・慢動作 | Boss 側身倒下，慢動作中身體一節一節落地，揚起塵土 | `the boss falls onto its side in slow motion, its body hitting the ground section by section, dust rising along its length` |
+| K15 | 冰封凍結 | Boss 被冰霜從命中處覆蓋，整隻凍成一座冰雕，停在原地 | `frost spreads from the point of impact across the boss until it is frozen solid into a giant ice sculpture, still standing in place` |
+| K16 | 機械停擺・零件掉落 | 機械類 Boss 的燈光一盞盞熄滅，零件和齒輪掉落，身體癱倒 | `the lights on the mechanical boss go out one by one, parts and gears dropping off, and its body slumps down, powered off` |
+| K17 | 倒進水裡・巨浪 | 在水邊或海上時，Boss 倒進水裡，激起巨大的水花和浪 | `the boss topples into the water, throwing up a huge splash and a towering wave, its body still visible beneath the spray` |
+| K18 | 身體裂開・光從裂縫透出 | Boss 身體裂開數道縫，光從裂縫透出，然後整隻癱倒，裂縫仍在發光 | `cracks split across the boss's body with light shining through them, then it slumps down, the cracks still glowing` |
+| K19 | 趴伏不動・煙塵散去 | Boss 趴在地上不動，煙塵慢慢散去，露出牠倒下的巨大身軀 | `the boss lies sprawled on the ground, motionless, as the smoke and dust slowly clear to reveal its huge fallen body` |
+| K20 | 跪下低頭・臣服 | Boss 跪下來，低下頭，不再攻擊，像是認輸 | `the boss kneels and lowers its head before the heroine, no longer attacking, as if yielding` |
